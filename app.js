@@ -27,8 +27,8 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 // Primary Phone & WhatsApp Number
-const PHONE_NUMBER = "918074014420";
-const DISPLAY_PHONE = "80740 14420";
+const PHONE_NUMBER = "918019993611";
+const DISPLAY_PHONE = "80199 93611";
 
 /* --------------------------------------------------------------------------
    1. NAVBAR & STICKY HEADER
