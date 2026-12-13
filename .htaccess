@@ -21,6 +21,7 @@ RewriteRule ^blog/hyderabad-sanitation-guide/?$ blog/hyderabad-sanitation-guide/
 RewriteRule ^blog/sewage-drain-cleaning-vehicles-hyderabad/?$ blog/sewage-drain-cleaning-vehicles-hyderabad/index.html [L]
 RewriteRule ^blog/compliance-guide/?$ blog/compliance-guide/index.html [L]
 RewriteRule ^blog/how-often-to-clean-septic-tank/?$ blog/how-often-to-clean-septic-tank/index.html [L]
+RewriteRule ^blog/7-warning-signs-septic-tank-is-full/?$ blog/7-warning-signs-septic-tank-is-full/index.html [L]
 RewriteRule ^compliance/?$ blog/compliance-guide/index.html [L]
 RewriteRule ^contact/?$ contact/index.html [L]
 RewriteRule ^terms/?$ terms/index.html [L]
