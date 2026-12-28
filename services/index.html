@@ -2,15 +2,20 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-QN3440NWV0');
-  </script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QN3440NWV0');
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0';
+    document.head.appendChild(s);
+  }, 1500);
+});
+</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,15 +48,14 @@
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 
   <!-- Sitemap Link -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.min.css?v=10">
 
   <script type="application/ld+json">
   {
@@ -126,7 +130,7 @@
       </a>
 
       <a href="/home" class="brand-logo">
-        <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img">
+        <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" width="68" height="68" decoding="async">
         <div class="logo-text-col">
           <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
           <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We Arrive<span
@@ -165,7 +169,7 @@
         <!-- Horizontal Card 1: Septic Tank Cleaning -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_1_septic.jpg" alt="Septic Tank Cleaning Tanker at Gated Community" loading="lazy">
+            <img src="/assets/service_1_septic.webp" alt="Septic Tank Cleaning Tanker at Gated Community" loading="lazy" width="960" height="720" srcset="/assets/service_1_septic-480.webp 480w, /assets/service_1_septic.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">🏢 Apartments &amp; Villas</span>
           </div>
           <div class="service-h-content">
@@ -205,7 +209,7 @@
         <!-- Horizontal Card 2: Drainage & Sewer Jetting -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_2_drainage.jpg" alt="High Pressure Hydro Jetting Machine" loading="lazy">
+            <img src="/assets/service_2_drainage.webp" alt="High Pressure Hydro Jetting Machine" loading="lazy" width="960" height="720" srcset="/assets/service_2_drainage-480.webp 480w, /assets/service_2_drainage.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">⚡ 250-Bar Hydro Jetting</span>
           </div>
           <div class="service-h-content">
@@ -245,7 +249,7 @@
         <!-- Horizontal Card 3: STP Tank Cleaning -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_3_stp.jpg" alt="Sewage Treatment Plant STP Overhaul" loading="lazy">
+            <img src="/assets/service_3_stp.webp" alt="Sewage Treatment Plant STP Overhaul" loading="lazy" width="960" height="720" srcset="/assets/service_3_stp-480.webp 480w, /assets/service_3_stp.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">🔬 7-Chamber Biological Overhaul</span>
           </div>
           <div class="service-h-content">
@@ -285,7 +289,7 @@
         <!-- Horizontal Card 4: Grease Trap Cleaning -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_4_grease.jpg" alt="Commercial Kitchen Grease Trap Cleanout" loading="lazy">
+            <img src="/assets/service_4_grease.webp" alt="Commercial Kitchen Grease Trap Cleanout" loading="lazy" width="960" height="720" srcset="/assets/service_4_grease-480.webp 480w, /assets/service_4_grease.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">🍳 Commercial Kitchen FOG Clean</span>
           </div>
           <div class="service-h-content">
@@ -322,7 +326,7 @@
         <!-- Horizontal Card 5: Portable Toilet Sanitation -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_5_portable.jpg" alt="Portable Cabin Suction and Wash" loading="lazy">
+            <img src="/assets/service_5_portable.webp" alt="Portable Cabin Suction and Wash" loading="lazy" width="960" height="720" srcset="/assets/service_5_portable-480.webp 480w, /assets/service_5_portable.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">🏗️ Construction &amp; Events</span>
           </div>
           <div class="service-h-content">
@@ -359,7 +363,7 @@
         <!-- Horizontal Card 6: Basement Drainage -->
         <div class="service-horizontal-card reveal">
           <div class="service-h-img">
-            <img src="/assets/service_6_basement.jpg" alt="Basement Low Clearance Vacuum Tanker" loading="lazy">
+            <img src="/assets/service_6_basement.webp" alt="Basement Low Clearance Vacuum Tanker" loading="lazy" width="960" height="720" srcset="/assets/service_6_basement-480.webp 480w, /assets/service_6_basement.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">🚗 Low Clearance Under 2.4m</span>
           </div>
           <div class="service-h-content">
@@ -698,7 +702,7 @@
       <div class="footer-grid reveal-stagger">
         <div class="footer-brand reveal">
           <div class="brand-logo">
-            <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img">
+            <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" width="68" height="68" decoding="async">
             <div class="logo-text-col">
               <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
               <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We
@@ -767,7 +771,7 @@
   </footer>
 
   <!-- Scripts -->
-  <script src="/app.js"></script>
+  <script src="/app.min.js?v=10" defer></script>
 </body>
 
 </html>

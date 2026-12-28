@@ -2,15 +2,20 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-QN3440NWV0');
-  </script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QN3440NWV0');
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0';
+    document.head.appendChild(s);
+  }, 1500);
+});
+</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -22,13 +27,12 @@
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 
   <!-- Sitemap Link -->
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.min.css?v=10">
 
   
 <link rel="canonical" href="https://www.dialaseptictankcleaners.com/blog/compliance-guide">
@@ -68,7 +72,7 @@
       </div>
 
       <a href="/home" class="brand-logo">
-        <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img" decoding="async">
+        <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" decoding="async" width="68" height="68">
         <div class="logo-text-col">
           <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
           <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We Arrive<span
@@ -213,9 +217,9 @@
 
       <!-- Photo 1: Crew on site -->
       <figure class="blog-featured-figure" style="margin-top: 1.5rem; margin-bottom: 1.5rem;">
-        <img src="/assets/dial-a-septic-safety-crew-hyderabad.jpg"
+        <img src="/assets/dial-a-septic-safety-crew-hyderabad.webp"
           alt="Crew on site in hi-vis vests, ID cards, safety glasses and gumboots outside an operational commercial site"
-          class="blog-featured-img" decoding="async">
+          class="blog-featured-img" decoding="async" width="960" height="1280" srcset="/assets/dial-a-septic-safety-crew-hyderabad-480.webp 480w, /assets/dial-a-septic-safety-crew-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
         <div class="blog-img-caption">
           Crew on site in hi-vis vests, ID cards, safety glasses, respirators and gumboots.
         </div>
@@ -229,14 +233,14 @@
       <!-- Before and After Photos -->
       <div class="blog-before-after-grid">
         <div class="blog-before-after-card">
-          <img src="/assets/septic-cleaning-truck-hero-hyderabad.jpg" alt="Before: sludge build-up in a commercial tank" class="blog-before-after-img" decoding="async" loading="lazy">
+          <img src="/assets/septic-cleaning-truck-hero-hyderabad.webp" alt="Before: sludge build-up in a commercial tank" class="blog-before-after-img" decoding="async" loading="lazy" width="960" height="1280" srcset="/assets/septic-cleaning-truck-hero-hyderabad-480.webp 480w, /assets/septic-cleaning-truck-hero-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
           <div class="blog-before-after-label">
             <span style="color: #D32F2F; font-weight: 800;">🔴 Before:</span> Sludge build-up in a commercial tank.
           </div>
         </div>
 
         <div class="blog-before-after-card">
-          <img src="/assets/hyderabad-mechanised-sanitation-compliance.jpg" alt="After: washed down and cleared commercial tank" class="blog-before-after-img" decoding="async" loading="lazy">
+          <img src="/assets/hyderabad-mechanised-sanitation-compliance.webp" alt="After: washed down and cleared commercial tank" class="blog-before-after-img" decoding="async" loading="lazy" width="960" height="1280" srcset="/assets/hyderabad-mechanised-sanitation-compliance-480.webp 480w, /assets/hyderabad-mechanised-sanitation-compliance.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
           <div class="blog-before-after-label">
             <span style="color: var(--primary-brand); font-weight: 800;">🟢 After:</span> Washed down and cleared.
           </div>
@@ -245,9 +249,9 @@
 
       <!-- Photo 3: Washing down with harness & lifeline -->
       <figure class="blog-featured-figure" style="margin-top: 1.5rem; margin-bottom: 2rem;">
-        <img src="/assets/sanitation-crew-site-work-hyderabad.jpg"
+        <img src="/assets/sanitation-crew-site-work-hyderabad.webp"
           alt="Washing down with a high-pressure hose, with suction hose, harness and life-line in place"
-          class="blog-featured-img" decoding="async" loading="lazy">
+          class="blog-featured-img" decoding="async" loading="lazy" width="960" height="1280" srcset="/assets/sanitation-crew-site-work-hyderabad-480.webp 480w, /assets/sanitation-crew-site-work-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
         <div class="blog-img-caption">
           Washing down with a high-pressure hose, with suction hose, harness and life-line in place.
         </div>
@@ -474,7 +478,7 @@
       <div class="footer-grid reveal-stagger">
         <div class="footer-brand reveal">
           <div class="brand-logo">
-            <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img" decoding="async">
+            <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" decoding="async" width="68" height="68">
             <div class="logo-text-col">
               <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
               <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We
@@ -537,7 +541,7 @@
   </footer>
 
   <!-- Javascript -->
-  <script src="/app.js"></script>
+  <script src="/app.min.js?v=10" defer></script>
 </body>
 
 </html>

@@ -2,15 +2,20 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-QN3440NWV0');
-  </script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QN3440NWV0');
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0';
+    document.head.appendChild(s);
+  }, 1500);
+});
+</script>
 
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -43,15 +48,14 @@
   <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 
   <!-- Sitemap Link -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="stylesheet" href="/styles.min.css?v=10">
 
   <script type="application/ld+json">
   {
@@ -106,7 +110,7 @@
       </a>
 
       <a href="/home" class="brand-logo">
-        <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img">
+        <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" width="68" height="68" decoding="async">
         <div class="logo-text-col">
           <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
           <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We Arrive<span
@@ -151,7 +155,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/septic-tank-safety-never-go-inside'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog9_img_1.jpg" alt="Worker in full-face mask and coverall climbing a ladder out of an underground chamber" loading="lazy">
+            <img src="/assets/blog9_img_1.webp" alt="Worker in full-face mask and coverall climbing a ladder out of an underground chamber" loading="lazy" width="900" height="1200" decoding="async">
             <span class="service-h-badge">⚠️ Safety Guide</span>
           </div>
           <div class="service-h-content">
@@ -208,7 +212,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/mechanised-vs-manual-septic-cleaning'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog8_img_1.jpg" alt="High-pressure washing inside a large tank, with harness and ladder access" loading="lazy">
+            <img src="/assets/blog8_img_1.webp" alt="High-pressure washing inside a large tank, with harness and ladder access" loading="lazy" width="900" height="674" decoding="async">
             <span class="service-h-badge">🦺 Safety Guide</span>
           </div>
           <div class="service-h-content">
@@ -266,7 +270,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/post-monsoon-septic-check'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog7_img_1.jpg" alt="Two workers in protective suits, harnesses and respirators cleaning inside a large tank" loading="lazy">
+            <img src="/assets/blog7_img_1.webp" alt="Two workers in protective suits, harnesses and respirators cleaning inside a large tank" loading="lazy" width="900" height="675" decoding="async">
             <span class="service-h-badge">🌧️ Seasonal Guide</span>
           </div>
           <div class="service-h-content">
@@ -324,7 +328,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/septic-tank-near-water-sump'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog6_img_1.jpg" alt="Worker pressure washing the wall of a large empty tank" loading="lazy">
+            <img src="/assets/blog6_img_1.webp" alt="Worker pressure washing the wall of a large empty tank" loading="lazy" width="900" height="674" decoding="async">
             <span class="service-h-badge">💧 Water Safety Guide</span>
           </div>
           <div class="service-h-content">
@@ -381,7 +385,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/7-warning-signs-septic-tank-is-full'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog5_img_1.jpg" alt="Crew in protective suits, helmets and yellow boots cleaning the floor of a large underground tank" loading="lazy">
+            <img src="/assets/blog5_img_1.webp" alt="Crew in protective suits, helmets and yellow boots cleaning the floor of a large underground tank" loading="lazy" width="900" height="675" decoding="async">
             <span class="service-h-badge">⚠️ Septic Care Guide</span>
           </div>
           <div class="service-h-content">
@@ -439,7 +443,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/how-often-to-clean-septic-tank'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog4_img_1.jpg" alt="Septic tank desludging suction vehicle used for mechanical septic tank cleaning in Hyderabad" loading="lazy">
+            <img src="/assets/blog4_img_1.webp" alt="Septic tank desludging suction vehicle used for mechanical septic tank cleaning in Hyderabad" loading="lazy" width="900" height="675" decoding="async">
             <span class="service-h-badge">🗓️ Septic Care Guide</span>
           </div>
           <div class="service-h-content">
@@ -498,7 +502,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/compliance-guide'" title="Click to open the complete compliance guide">
           <div class="service-h-img">
-            <img src="/assets/dial-a-septic-safety-crew-hyderabad.jpg" alt="Dial-a-Septic compliant crew in full PPE with ID cards and equipment" loading="lazy" decoding="async">
+            <img src="/assets/dial-a-septic-safety-crew-hyderabad.webp" alt="Dial-a-Septic compliant crew in full PPE with ID cards and equipment" loading="lazy" decoding="async" width="960" height="1280" srcset="/assets/dial-a-septic-safety-crew-hyderabad-480.webp 480w, /assets/dial-a-septic-safety-crew-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="service-h-badge">⚖️ Compliance Guide</span>
           </div>
           <div class="service-h-content">
@@ -554,7 +558,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/sewage-drain-cleaning-vehicles-hyderabad'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/blog-fleet/fleet_img_0.jpeg" alt="High-pressure jetting machine and sewer cleaning fleet in Hyderabad" loading="lazy">
+            <img src="/assets/blog-fleet/fleet_img_0.webp" alt="High-pressure jetting machine and sewer cleaning fleet in Hyderabad" loading="lazy" width="900" height="1200" decoding="async">
             <span class="service-h-badge">🚛 Fleet Guide</span>
           </div>
           <div class="service-h-content">
@@ -612,7 +616,7 @@
         <div class="service-horizontal-card blog-horizontal-card reveal"
           onclick="window.location.href='/blog/hyderabad-sanitation-guide'" title="Click to open the complete blog">
           <div class="service-h-img">
-            <img src="/assets/hero_tanker.jpg" alt="Dial-a-Septic vacuum tanker and crew in Hyderabad" loading="lazy">
+            <img src="/assets/hero_tanker.webp" alt="Dial-a-Septic vacuum tanker and crew in Hyderabad" loading="lazy" width="960" height="1213" srcset="/assets/hero_tanker-480.webp 480w, /assets/hero_tanker.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-h-badge">📘 Hyderabad Sanitation Guide</span>
           </div>
           <div class="service-h-content">
@@ -711,7 +715,7 @@
       <div class="footer-grid reveal-stagger">
         <div class="footer-brand reveal">
           <div class="brand-logo">
-            <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img">
+            <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" width="68" height="68" decoding="async">
             <div class="logo-text-col">
               <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
               <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We
@@ -777,7 +781,7 @@
   </footer>
 
   <!-- Javascript -->
-  <script src="/app.js"></script>
+  <script src="/app.min.js?v=10" defer></script>
 </body>
 
 </html>

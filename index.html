@@ -2,15 +2,20 @@
 <html lang="en">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-QN3440NWV0');
-  </script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-QN3440NWV0');
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=G-QN3440NWV0';
+    document.head.appendChild(s);
+  }, 1500);
+});
+</script>
 
 
 
@@ -45,15 +50,19 @@
   <!-- Google Fonts: Oswald, Outfit & Plus Jakarta Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Outfit:wght@700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"></noscript>
 
   <!-- Sitemap Link -->
   <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml">
 
   <!-- CSS Stylesheet -->
-  <link rel="stylesheet" href="/styles.css?v=9">
+  <link rel="preload" as="style" href="/styles.min.css?v=10" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="preload" as="style" href="/styles.min.css?v=10" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="preload" as="image" href="/assets/septic-cleaning-truck-hero-hyderabad-480.webp" imagesrcset="/assets/septic-cleaning-truck-hero-hyderabad-480.webp 480w, /assets/septic-cleaning-truck-hero-hyderabad.webp 960w" imagesizes="100vw" fetchpriority="high">
+  <style id="critical-css">:root{--primary-brand:#2e7d32;--primary-brand-dark:#1b5e20;--primary-brand-light:#e8f5e9;--accent-highlight:#ff7043;--accent-highlight-hover:#f4511e;--accent-shadow:#ff704359;--clean-bg:#fff;--clean-bg-soft:#f8faf9;--clean-bg-subtle:#f1f5f2;--clean-card-bg:#fff;--neutral-border:#e0e0e0;--supporting-neutral:#616161;--neutral-dark:#1a1a1a;--neutral-medium:#333;--navy-950:#fff;--navy-900:#f8faf9;--navy-850:#fff;--navy-800:#f1f5f2;--navy-700:#e0e0e0;--cyan-400:#2e7d32;--cyan-500:#1b5e20;--cyan-bright:#2e7d32;--blue-500:#2e7d32;--blue-600:#1b5e20;--blue-glow:#2e7d3226;--green-500:#2e7d32;--green-glow:#2e7d3233;--amber-400:#ff7043;--amber-500:#f4511e;--amber-glow:#ff704340;--slate-50:#1a1a1a;--slate-100:#1a1a1a;--slate-200:#333;--slate-300:#424242;--slate-400:#616161;--slate-500:#9e9e9e;--white:#fff;--glass-bg:#fff;--glass-border:#e0e0e0;--font-heading:"Outfit", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;--font-body:"Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;--max-width:1240px;--radius-sm:8px;--radius-md:14px;--radius-lg:20px;--radius-full:9999px;--shadow-sm:0 4px 12px #0000000d;--shadow-md:0 8px 24px #00000012;--shadow-lg:0 16px 40px #00000017;--shadow-accent:0 8px 22px #ff704359}*,:after,:before{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;font-size:16px}body{font-family:var(--font-body);background-color:var(--clean-bg);color:var(--neutral-dark);line-height:1.6;font-weight:700;overflow-x:hidden;-webkit-font-smoothing:antialiased}h1,h2,h3,h4,h5,h6{font-family:var(--font-heading);color:var(--primary-brand);line-height:1.25;font-weight:800;letter-spacing:-.5px}p{color:var(--neutral-medium);font-weight:600;margin-bottom:1rem}b,strong{font-weight:800;color:var(--neutral-dark)}a{text-decoration:none;color:inherit;transition:all .2s}button,input,select,textarea{font-family:var(--font-body);border:none;outline:none}.btn,button{cursor:pointer}img{max-width:100%;height:auto;display:block}.container{width:100%;max-width:var(--max-width);margin:0 auto;padding:0 1.5rem}.section-head{text-align:center;max-width:1100px;width:100%;margin:0 auto 3rem}.section-tag{display:inline-block;font-family:var(--font-heading);font-size:.82rem;font-weight:800;color:var(--primary-brand);background:var(--primary-brand-light);border:1px solid #2e7d324d;padding:.35rem .95rem;border-radius:var(--radius-full);text-transform:uppercase;letter-spacing:.85px;margin-bottom:.85rem}.section-title{font-size:clamp(1.4rem,2.5vw,2.25rem);font-weight:900;color:var(--primary-brand);margin-bottom:.75rem;line-height:1.25;letter-spacing:-.3px}.section-subtitle{font-size:1.05rem;font-weight:700;color:var(--neutral-medium);line-height:1.5;max-width:750px;margin-left:auto;margin-right:auto}.section-divider{width:100%;height:2px;background:linear-gradient(90deg,#0000,#e0e0e0 50%,#0000);margin:0 auto}.header-nav{position:sticky;top:0;z-index:1000;background:#fff;border-bottom:2px solid var(--neutral-border);box-shadow:0 2px 14px #0000000d;transition:all .3s}.header-nav.scrolled{background:#fff;box-shadow:0 6px 20px #00000014}.nav-container{justify-content:space-between;padding:.85rem 1.5rem;max-width:var(--max-width);margin:0 auto}.brand-logo,.logo-icon-wrap,.nav-container{display:flex;align-items:center}.brand-logo{gap:.85rem;text-decoration:none}.brand-logo-img{width:68px;height:68px;border-radius:50%;object-fit:cover;box-shadow:0 4px 14px #2e7d3247;border:2.5px solid var(--primary-brand);background:#fff;flex-shrink:0;transition:transform .25s,box-shadow .25s}.brand-logo:hover .brand-logo-img{transform:scale(1.08);box-shadow:0 6px 18px #2e7d3261}.site-footer .brand-logo-img{width:72px;height:72px}.logo-icon-wrap{width:44px;height:44px;background:var(--primary-brand);border-radius:var(--radius-md);justify-content:center;box-shadow:0 4px 12px #2e7d324d;flex-shrink:0}.logo-icon-wrap svg{width:24px;height:24px;color:#fff}.logo-text-col{display:flex;flex-direction:column}.logo-main-title{font-family:var(--font-heading);font-size:1.15rem;font-weight:900;letter-spacing:-.5px;color:var(--primary-brand);line-height:1.1}.logo-main-title span{color:var(--neutral-dark)}.logo-subtitle{font-size:.72rem;color:#16a34a;letter-spacing:.7px;text-transform:uppercase;font-weight:800;margin-top:2px;display:flex;align-items:center;white-space:nowrap}.logo-dot{display:inline-block;width:4.5px;height:4.5px;background-color:#22c55e;border-radius:50%;margin:0 6px;flex-shrink:0}.logo-dot:first-child{margin-left:0;margin-right:5px}.nav-menu{display:flex;align-items:center;gap:1.5rem;list-style:none}.nav-item a{color:var(--neutral-dark);font-weight:800;font-size:.95rem;padding:.45rem .75rem;border-radius:var(--radius-sm);transition:all .2s}.nav-item a:hover{color:var(--primary-brand);background:var(--primary-brand-light)}.nav-actions{display:flex;align-items:center;gap:.85rem}.btn-nav-contact{background:var(--primary-brand);color:#fff!important;font-weight:800;font-size:.88rem;padding:.55rem 1.1rem;border-radius:var(--radius-sm);border:none;transition:all .2s;box-shadow:0 4px 12px #2e7d3240}.btn-nav-contact:hover{background:var(--primary-brand-dark);transform:translateY(-1px)}.mobile-toggle{display:none;background:#0000;color:var(--neutral-dark);padding:.5rem;border-radius:var(--radius-sm)}.mobile-toggle svg{width:28px;height:28px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.75rem 1.4rem;font-family:var(--font-heading);font-weight:800;font-size:.95rem;letter-spacing:.2px;border-radius:var(--radius-md);transition:all .25s cubic-bezier(.16,1,.3,1);text-align:center}.btn-accent,.btn-primary{background:var(--accent-highlight);color:#fff;box-shadow:var(--shadow-accent);border:none}.btn-accent:hover,.btn-primary:hover{background:var(--accent-highlight-hover);transform:translateY(-2px);box-shadow:0 10px 25px #ff704380;color:#fff}.btn-whatsapp{background:var(--accent-highlight);color:#fff;box-shadow:var(--shadow-accent)}.btn-whatsapp:hover{background:var(--accent-highlight-hover);transform:translateY(-2px);box-shadow:0 10px 25px #ff704380;color:#fff}.btn-outline{background:#fff;border:2px solid var(--primary-brand);color:var(--primary-brand);font-weight:800}.btn-outline:hover{background:var(--primary-brand);color:#fff;transform:translateY(-2px)}.btn-outline-white{background:#ffffffeb;border:2px solid var(--primary-brand);color:var(--primary-brand);font-weight:800;box-shadow:0 4px 14px #00000014}.btn-outline-white:hover{background:var(--primary-brand);color:#fff;transform:translateY(-2px)}.hero-video-section{position:relative;min-height:88vh;display:flex;align-items:center;justify-content:flex-start;overflow:hidden;background-color:#0c1824}.hero-video-bg-wrap{position:absolute;top:0;left:0;width:100%;height:100%;z-index:1;overflow:hidden}.hero-video-bg-wrap .hero-poster-img,.hero-video-bg-wrap video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.78) contrast(1.12)}.hero-video-bg-wrap video{opacity:0;transition:opacity .5s}.hero-video-bg-wrap video.is-playing{opacity:1}.hero-video-overlay{position:absolute;top:0;left:0;width:100%;height:100%;background:linear-gradient(90deg,#081624f0,#081624d6 48%,#08162485);z-index:2}.hero-video-content{position:relative;z-index:3;width:100%;max-width:var(--max-width);margin:0 auto;text-align:left;padding:2rem 1.5rem 2.5rem;color:#fff}.hero-badge{display:inline-flex;align-items:center;gap:.6rem;padding:.38rem 1rem;background:#00be911f;border:1.5px solid #00d6967a;border-radius:var(--radius-full);margin-top:0;margin-bottom:.9rem;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}.hero-badge-dot{width:8px;height:8px;border-radius:50%;background-color:#00e5a3;box-shadow:0 0 10px #00e5a3;display:inline-block}.hero-badge-text{font-family:var(--font-heading);font-size:.84rem;font-weight:800;color:#00e5a3;letter-spacing:1.8px;text-transform:uppercase}.hero-video-title{font-family:"Oswald",var(--font-heading),sans-serif;font-size:clamp(2.3rem,5vw,4.2rem);font-weight:700;line-height:1.12;letter-spacing:.5px;text-transform:uppercase;color:#fff;margin-bottom:1.2rem;max-width:860px;text-align:left;text-shadow:0 3px 18px #000000f2}.hero-video-lead{font-family:var(--font-body);font-size:clamp(1.02rem,1.8vw,1.2rem);font-weight:500;color:#cbd5e1;max-width:740px;margin:0 0 2rem;line-height:1.6;text-align:left;text-shadow:0 2px 10px #000000e6}.hero-video-actions{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:1.15rem;align-items:center;margin-bottom:2.25rem}.btn-hero-call{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:.95rem 1.85rem;background:#ea580c;color:#fff;border-radius:10px;font-family:var(--font-heading);font-size:1.05rem;font-weight:800;letter-spacing:.2px;box-shadow:0 6px 20px #ea580c73;transition:all .25s cubic-bezier(.16,1,.3,1);text-decoration:none;border:none}.btn-hero-call:hover{background:#c2410c;transform:translateY(-2px);box-shadow:0 10px 25px #ea580c99;color:#fff}.btn-hero-services,.btn-hero-whatsapp{display:inline-flex;align-items:center;justify-content:center;gap:.65rem;padding:.95rem 1.85rem;background:#00d696;color:#062b1e;border-radius:10px;font-family:var(--font-heading);font-size:1.05rem;font-weight:800;letter-spacing:.2px;box-shadow:0 6px 20px #00d69659;transition:all .25s cubic-bezier(.16,1,.3,1);text-decoration:none;border:none}.btn-hero-services:hover,.btn-hero-whatsapp:hover{background:#00ba83;transform:translateY(-2px);box-shadow:0 10px 25px #00d69680;color:#062b1e}.hero-features-grid{display:flex;align-items:center;justify-content:flex-start;flex-flow:wrap;gap:1.15rem;max-width:100%;margin:0;width:100%;padding-top:.5rem;border-top:none}.hero-feature-card{background:#0c1822b8;border:1px solid #ffffff2e;border-radius:10px;padding:.65rem 1.15rem;display:inline-flex;align-items:center;gap:.65rem;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 4px 16px #00000059;transition:transform .25s,border-color .25s,background .25s;white-space:nowrap}.hero-feature-card:hover{transform:translateY(-2px);border-color:#00d6968c;background:#0c1822e6}.hero-feature-icon{width:28px;height:28px;border-radius:50%;border:1.5px solid #00d696;display:flex;align-items:center;justify-content:center;color:#00d696;flex-shrink:0;font-size:.85rem}.hero-feature-text{color:#fff;font-size:.95rem;font-weight:700;letter-spacing:.2px}.stats-section{background:#fff;border-bottom:2px solid var(--neutral-border);padding:2.75rem 0}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}.stat-box{text-align:center;border-right:2px solid var(--neutral-border);padding:.5rem 1rem}.stat-box:last-child{border-right:none}.stat-number{font-family:var(--font-heading);font-size:clamp(2rem,3.5vw,2.75rem);font-weight:900;color:var(--primary-brand);line-height:1.1;margin-bottom:.35rem}.stat-label{font-size:1rem;font-weight:800;color:var(--neutral-dark);margin-bottom:.25rem}.nav-item.mobile-only{display:none}@media(max-width:768px){.header-nav{border-bottom:1.5px solid var(--neutral-border)}.nav-container{padding:.65rem 1rem;align-items:center;gap:.75rem;position:relative}.brand-logo{display:flex;align-items:center;gap:.65rem;min-width:0;flex:1}.brand-logo-img{width:48px;height:48px;border-width:2px;flex-shrink:0}.logo-text-col{display:flex;flex-direction:column;justify-content:center;min-width:0}.logo-main-title{font-size:clamp(.92rem,3.8vw,1.05rem);font-weight:900;line-height:1.15;letter-spacing:-.3px;white-space:normal}.logo-subtitle{font-size:clamp(.58rem,2.2vw,.68rem);letter-spacing:.3px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.logo-dot{width:3.5px;height:3.5px;margin:0 4px;flex-shrink:0}.mobile-toggle{display:inline-flex;align-items:center;justify-content:center;width:42px;height:42px;padding:0;border-radius:var(--radius-sm);flex-shrink:0;color:var(--neutral-dark);background:#0000}.mobile-toggle svg{width:26px;height:26px}.nav-menu{position:fixed;top:64px;left:0;right:0;background:#fff;flex-direction:column;padding:1.5rem 1.25rem;gap:.75rem;border-bottom:2px solid var(--neutral-border);transform:translateY(-130%);transition:transform .3s cubic-bezier(.16,1,.3,1);box-shadow:0 12px 30px #0000001f}.nav-menu.open{transform:translateY(0)}.nav-item a{display:block;padding:.7rem .9rem;font-size:1rem;font-weight:800;border-radius:var(--radius-sm)}.btn-nav-contact,.nav-actions,.sticky-mobile-bar{display:none!important}.nav-item.mobile-only{display:block}body{padding-bottom:0!important}.hero-video-section{min-height:auto;padding:3.5rem 0 3rem}.hero-video-content{padding:2rem 1.25rem;text-align:left}.hero-video-title{font-size:clamp(2rem,7vw,3rem);text-align:left;line-height:1.15}.hero-video-lead{text-align:left;font-size:1rem}.hero-features-grid{display:flex;flex-flow:wrap;gap:.75rem;max-width:100%;margin:0;padding-top:.5rem;border-top:none}.hero-feature-card{padding:.55rem .95rem;gap:.55rem}.hero-feature-text{font-size:.88rem;white-space:normal}}</style>
+  <link rel="preload" as="style" href="/styles.min.css?v=10" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="/styles.min.css?v=10"></noscript></noscript></noscript>
 
   <!-- Schema.org Structured Data (LocalBusiness, WebSite, Service Catalog & FAQs) -->
   <script type="application/ld+json">
@@ -194,10 +203,10 @@
   <!-- ==========================================================================
        NAVIGATION BAR
        ========================================================================== -->
-  <nav class="header-nav" id="mainNavbar">
+  <nav class="header-nav" id="mainNavbar" aria-label="Primary Navigation">
     <div class="nav-container">
       <a href="#hero" class="brand-logo">
-        <img src="/assets/logo_web.png" alt="Dial-a-Septic Tank Cleaners Logo" class="brand-logo-img">
+        <img src="/assets/logo_144.webp" alt="Dial-a-Septic Tank Cleaners Logo" class="brand-logo-img" width="68" height="68" decoding="async">
         <div class="logo-text-col">
           <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
           <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We Arrive<span
@@ -220,7 +229,7 @@
 
       </div>
 
-      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation">
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation" aria-expanded="false" aria-controls="navMenu">
         <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
         </svg>
@@ -229,18 +238,21 @@
   </nav>
 
   <!-- ==========================================================================
-       SECTION 1: HERO SECTION WITH VIDEO BACKGROUND (20s Seamless Loop)
+       SECTION 1: HERO SECTION (Instant Poster LCP + Deferred Seamless Video)
        ========================================================================== -->
+  <main id="main-content">
   <section class="hero-video-section" id="hero">
     <div class="hero-video-bg-wrap">
-      <video id="heroVideoBg" autoplay muted loop playsinline poster="/assets/septic-cleaning-truck-hero-hyderabad.jpg">
-        <source src="/assets/video3.mp4" type="video/mp4">
-        Your browser does not support HTML5 video.
-      </video>
+      <img src="/assets/septic-cleaning-truck-hero-hyderabad-480.webp"
+        srcset="/assets/septic-cleaning-truck-hero-hyderabad-480.webp 480w, /assets/septic-cleaning-truck-hero-hyderabad.webp 960w"
+        sizes="100vw" width="960" height="1280"
+        alt="Dial-a-Septic Tank Cleaners 24/7 vacuum tanker fleet in Hyderabad"
+        class="hero-poster-img" fetchpriority="high" decoding="sync">
+      <video id="heroVideoBg" muted loop playsinline preload="none" data-src="/assets/video3.mp4" aria-label="Dial-a-Septic vacuum suction truck operation video"></video>
       <div class="hero-video-overlay"></div>
     </div>
 
-    <div class="hero-video-content reveal-scale">
+    <div class="hero-video-content">
 
 
       <h1 class="hero-video-title">
@@ -367,7 +379,7 @@
         <!-- Service Card 1: Septic Tank Cleaning -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/service_1_septic.jpg" alt="Septic Tank Cleaning Tanker at Gated Community" loading="lazy">
+            <img src="/assets/service_1_septic.webp" alt="Septic Tank Cleaning Tanker at Gated Community" loading="lazy" width="960" height="720" srcset="/assets/service_1_septic-480.webp 480w, /assets/service_1_septic.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-card-badge">🏢 Gated High-Rises &amp; Villas</span>
           </div>
           <div class="service-card-body">
@@ -379,7 +391,7 @@
                   </path>
                 </svg>
               </div>
-              <span class="service-card-num">01</span>
+              <span class="service-card-num" aria-hidden="true">01</span>
             </div>
             <h3 class="service-card-title">1. Septic Tank Cleaning</h3>
 
@@ -420,7 +432,7 @@
         <!-- Service Card 2: Drainage & Sewer Jetting -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/sewer-hydro-jetting-machine-hyderabad.jpg" alt="High pressure 250-bar hydro jetting machine for drainage cleaning in Hyderabad" loading="lazy" decoding="async">
+            <img src="/assets/sewer-hydro-jetting-machine-hyderabad.webp" alt="High pressure 250-bar hydro jetting machine for drainage cleaning in Hyderabad" loading="lazy" decoding="async" width="960" height="720" srcset="/assets/sewer-hydro-jetting-machine-hyderabad-480.webp 480w, /assets/sewer-hydro-jetting-machine-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="service-card-badge">⚡ 250-Bar Hydro Jetting</span>
           </div>
           <div class="service-card-body">
@@ -430,7 +442,7 @@
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
                 </svg>
               </div>
-              <span class="service-card-num">02</span>
+              <span class="service-card-num" aria-hidden="true">02</span>
             </div>
             <h3 class="service-card-title">2. Drainage &amp; Sewer Jetting</h3>
 
@@ -471,7 +483,7 @@
         <!-- Service Card 3: STP Tank Cleaning -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/service_3_stp.jpg" alt="7-chamber Sewage Treatment Plant STP tank cleaning in Hyderabad" loading="lazy" decoding="async">
+            <img src="/assets/service_3_stp.webp" alt="7-chamber Sewage Treatment Plant STP tank cleaning in Hyderabad" loading="lazy" decoding="async" width="960" height="720" srcset="/assets/service_3_stp-480.webp 480w, /assets/service_3_stp.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="service-card-badge">🔬 7-Chamber Biological Overhaul</span>
           </div>
           <div class="service-card-body">
@@ -483,7 +495,7 @@
                   </path>
                 </svg>
               </div>
-              <span class="service-card-num">03</span>
+              <span class="service-card-num" aria-hidden="true">03</span>
             </div>
             <h3 class="service-card-title">3. STP Tank Cleaning (MBBR & SBR Plants) </h3>
 
@@ -524,7 +536,7 @@
         <!-- Service Card 4: Grease Trap Cleaning -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/service_4_grease.jpg" alt="Commercial Kitchen Grease Trap Cleanout" loading="lazy">
+            <img src="/assets/service_4_grease.webp" alt="Commercial Kitchen Grease Trap Cleanout" loading="lazy" width="960" height="720" srcset="/assets/service_4_grease-480.webp 480w, /assets/service_4_grease.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-card-badge">🍳 Commercial Kitchen FOG Clean</span>
           </div>
           <div class="service-card-body">
@@ -536,7 +548,7 @@
                   </path>
                 </svg>
               </div>
-              <span class="service-card-num">04</span>
+              <span class="service-card-num" aria-hidden="true">04</span>
             </div>
             <h3 class="service-card-title">4. Grease Trap &amp; Kitchen Drain Cleaning</h3>
 
@@ -576,7 +588,7 @@
         <!-- Service Card 5: Portable Toilet Sanitation -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/service_5_portable.jpg" alt="Portable Cabin Suction and Wash" loading="lazy">
+            <img src="/assets/service_5_portable.webp" alt="Portable Cabin Suction and Wash" loading="lazy" width="960" height="720" srcset="/assets/service_5_portable-480.webp 480w, /assets/service_5_portable.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-card-badge">🏗️ Construction &amp; Events</span>
           </div>
           <div class="service-card-body">
@@ -588,7 +600,7 @@
                   </path>
                 </svg>
               </div>
-              <span class="service-card-num">05</span>
+              <span class="service-card-num" aria-hidden="true">05</span>
             </div>
             <h3 class="service-card-title">5. Portable Toilet Sanitation</h3>
 
@@ -628,7 +640,7 @@
         <!-- Service Card 6: Basement & Cellar Drainage -->
         <div class="service-card reveal-scale">
           <div class="service-card-media">
-            <img src="/assets/service_6_basement.jpg" alt="Basement Low Clearance Vacuum Tanker" loading="lazy">
+            <img src="/assets/service_6_basement.webp" alt="Basement Low Clearance Vacuum Tanker" loading="lazy" width="960" height="720" srcset="/assets/service_6_basement-480.webp 480w, /assets/service_6_basement.webp 960w" sizes="(max-width: 768px) 92vw, 440px" decoding="async">
             <span class="service-card-badge">🚗 Low Clearance Under 2.4m</span>
           </div>
           <div class="service-card-body">
@@ -639,7 +651,7 @@
                     d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path>
                 </svg>
               </div>
-              <span class="service-card-num">06</span>
+              <span class="service-card-num" aria-hidden="true">06</span>
             </div>
             <h3 class="service-card-title">6. Basement &amp; Cellar Drainage (B1/B2/B3)</h3>
 
@@ -770,7 +782,7 @@
         <!-- Right Visual Card -->
         <div class="why-visual-card reveal-right">
           <div class="why-img-box">
-            <img src="/assets/septic-tank-vacuum-tanker-hyderabad.jpg" alt="Dial-a-Septic mechanized vacuum tanker truck in Hyderabad" loading="lazy" decoding="async">
+            <img src="/assets/septic-tank-vacuum-tanker-hyderabad.webp" alt="Dial-a-Septic mechanized vacuum tanker truck in Hyderabad" loading="lazy" decoding="async" width="960" height="1280" srcset="/assets/septic-tank-vacuum-tanker-hyderabad-480.webp 480w, /assets/septic-tank-vacuum-tanker-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="service-card-badge">🚚 24/7 Heavy-Duty Fleet</span>
           </div>
           <div class="why-visual-caption">
@@ -798,8 +810,8 @@
         <!-- Container 1: Certified Safety Crew -->
         <div class="team-html-container reveal">
           <div class="team-photo-wrap">
-            <img src="/assets/dial-a-septic-safety-crew-hyderabad.jpg" alt="Dial-a-Septic Certified Safety Crew outside IKEA Hyderabad"
-              loading="lazy" decoding="async">
+            <img src="/assets/dial-a-septic-safety-crew-hyderabad.webp" alt="Dial-a-Septic Certified Safety Crew outside IKEA Hyderabad"
+              loading="lazy" decoding="async" width="960" height="1280" srcset="/assets/dial-a-septic-safety-crew-hyderabad-480.webp 480w, /assets/dial-a-septic-safety-crew-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="team-role-tag">🛡️ Field Safety Protocol</span>
           </div>
           <div class="team-body">
@@ -833,7 +845,7 @@
         <!-- Container 2: Operations & Engineering Team -->
         <div class="team-html-container reveal">
           <div class="team-photo-wrap">
-            <img src="/assets/dial-a-septic-operations-team-hyderabad.jpg" alt="Dial-a-Septic Technical Operations Team in Hyderabad" loading="lazy" decoding="async">
+            <img src="/assets/dial-a-septic-operations-team-hyderabad.webp" alt="Dial-a-Septic Technical Operations Team in Hyderabad" loading="lazy" decoding="async" width="960" height="1280" srcset="/assets/dial-a-septic-operations-team-hyderabad-480.webp 480w, /assets/dial-a-septic-operations-team-hyderabad.webp 960w" sizes="(max-width: 768px) 92vw, 440px">
             <span class="team-role-tag">🚛 Fleet Operations Control</span>
           </div>
           <div class="team-body">
@@ -882,15 +894,16 @@
         <!-- Review 1 -->
         <div class="video-review-card reveal">
           <div class="video-clip-container">
-            <video controls muted playsinline preload="metadata"
-              poster="/assets/kondapur-apartment-septic-cleaning-poster.jpg">
+            <video controls muted playsinline preload="none"
+              poster="/assets/kondapur-apartment-septic-cleaning-poster.webp"
+              aria-label="Kondapur apartment septic tank cleaning client video proof">
               <source src="/assets/video1.mp4" type="video/mp4">
               Your browser does not support HTML5 video.
             </video>
           </div>
           <div class="video-review-body">
             <div class="review-stars-row">
-              <div class="review-stars">★★★★★</div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
               <span class="review-verified-tag">✓ Verified RWA Job</span>
             </div>
             <p class="review-text">
@@ -899,9 +912,9 @@
               Outstanding professionalism!"
             </p>
             <div class="review-author-wrap">
-              <div class="review-author-avatar">VK</div>
+              <div class="review-author-avatar" aria-hidden="true">VK</div>
               <div class="review-author-info">
-                <h5>Venkat K.</h5>
+                <h3>Venkat K.</h3>
                 <p>RWA Secretary, Kondapur Towers</p>
               </div>
             </div>
@@ -911,14 +924,15 @@
         <!-- Review 2 -->
         <div class="video-review-card reveal">
           <div class="video-clip-container">
-            <video controls muted playsinline preload="metadata" poster="/assets/sewer-hydro-jetting-machine-hyderabad.jpg">
+            <video controls muted playsinline preload="none" poster="/assets/sewer-hydro-jetting-machine-hyderabad.webp"
+              aria-label="Hitech City IT park 250-bar sewer jetting video proof">
               <source src="/assets/video2.mp4" type="video/mp4">
               Your browser does not support HTML5 video.
             </video>
           </div>
           <div class="video-review-body">
             <div class="review-stars-row">
-              <div class="review-stars">★★★★★</div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
               <span class="review-verified-tag">✓ Verified IT Campus</span>
             </div>
             <p class="review-text">
@@ -927,9 +941,9 @@
               damage."
             </p>
             <div class="review-author-wrap">
-              <div class="review-author-avatar">RS</div>
+              <div class="review-author-avatar" aria-hidden="true">RS</div>
               <div class="review-author-info">
-                <h5>Rajesh S.</h5>
+                <h3>Rajesh S.</h3>
                 <p>Facility Operations Head, Hitech City IT Park</p>
               </div>
             </div>
@@ -939,14 +953,15 @@
         <!-- Review 3 -->
         <div class="video-review-card reveal">
           <div class="video-clip-container">
-            <video controls muted playsinline preload="metadata" poster="/assets/septic-cleaning-truck-hero-hyderabad.jpg">
+            <video controls muted playsinline preload="none" poster="/assets/septic-cleaning-truck-hero-hyderabad.webp"
+              aria-label="Jubilee Hills restaurant grease trap cleaning video proof">
               <source src="/assets/video3.mp4" type="video/mp4">
               Your browser does not support HTML5 video.
             </video>
           </div>
           <div class="video-review-body">
             <div class="review-stars-row">
-              <div class="review-stars">★★★★★</div>
+              <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
               <span class="review-verified-tag">✓ Verified F&amp;B Client</span>
             </div>
             <p class="review-text">
@@ -955,9 +970,9 @@
               elimination."
             </p>
             <div class="review-author-wrap">
-              <div class="review-author-avatar">AN</div>
+              <div class="review-author-avatar" aria-hidden="true">AN</div>
               <div class="review-author-info">
-                <h5>Anand N.</h5>
+                <h3>Anand N.</h3>
                 <p>F&amp;B Operations Director, Jubilee Hills</p>
               </div>
             </div>
@@ -1095,6 +1110,7 @@
       </div>
     </div>
   </section>
+  </main>
 
   <!-- ==========================================================================
        SITE FOOTER
@@ -1104,7 +1120,7 @@
       <div class="footer-grid reveal-stagger">
         <div class="footer-brand reveal">
           <div class="brand-logo">
-            <img src="/assets/logo_web.png" alt="Dial-a-Septic Logo" class="brand-logo-img">
+            <img src="/assets/logo_144.webp" alt="Dial-a-Septic Logo" class="brand-logo-img" width="72" height="72" decoding="async">
             <div class="logo-text-col">
               <span class="logo-main-title"><span>DIAL-A-SEPTIC TANK CLEANERS</span></span>
               <span class="logo-subtitle"><span class="logo-dot"></span>One Call<span class="logo-dot"></span>We
@@ -1171,5 +1187,5 @@
   </footer>
 
   <!-- Javascript -->
-  <script src="/app.js"></script>
+  <script src="/app.min.js?v=10" defer></script>
 </body>
