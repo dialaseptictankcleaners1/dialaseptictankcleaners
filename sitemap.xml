@@ -34,6 +34,14 @@
     <priority>0.9</priority>
   </url>
 
+  <!-- Areas We Serve -->
+  <url>
+    <loc>https://www.dialaseptictankcleaners.com/areas-we-serve</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
   <!-- Sanitation Blog & Hyderabad Guides -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog</loc>
