@@ -1200,6 +1200,7 @@ img {
   background: #DCF0DE;
 }
 
+.why-feature-content h3,
 .why-feature-content h4 {
   font-family: var(--font-heading);
   font-size: 1.18rem;
@@ -1262,6 +1263,7 @@ img {
   border-top: 1px solid #F1F5F2;
 }
 
+.why-visual-caption h3,
 .why-visual-caption h4 {
   font-family: var(--font-heading);
   font-size: 1.25rem;
@@ -1948,6 +1950,8 @@ img {
   line-height: 1.6;
 }
 
+.footer-col h3,
+.footer-col h4,
 .footer-col h5 {
   font-size: 1.05rem;
   font-weight: 800;
@@ -1959,6 +1963,8 @@ img {
   display: inline-block;
 }
 
+.footer-col h3::after,
+.footer-col h4::after,
 .footer-col h5::after {
   content: '';
   position: absolute;
@@ -4300,6 +4306,181 @@ img {
 @media (max-width: 768px) {
   .blog-before-after-grid,
   .blog-steps-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   TECHNICAL SEO ADDITIONS: BREADCRUMBS, SERVICE LINKS & NATIVE FAQ ACCORDION
+   ========================================================================== */
+.breadcrumb-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--neutral-medium);
+  margin-bottom: 1rem;
+}
+
+.breadcrumb-nav.breadcrumb-left {
+  justify-content: flex-start;
+}
+
+.breadcrumb-nav a {
+  color: var(--primary-brand);
+  text-decoration: none;
+}
+
+.breadcrumb-nav a:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  color: var(--neutral-light);
+  user-select: none;
+}
+
+.service-detail-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  width: 100%;
+  margin-top: 0.55rem;
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--primary-brand);
+  text-decoration: none;
+}
+
+.service-detail-link:hover {
+  text-decoration: underline;
+}
+
+.service-h-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  align-items: center;
+}
+
+.seo-faq-section {
+  padding: 4rem 0;
+  background: var(--clean-bg-soft);
+  border-top: 1px solid var(--neutral-border);
+}
+
+.seo-faq-list {
+  max-width: 880px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.seo-faq-item {
+  background: #FFFFFF;
+  border: 1.5px solid var(--neutral-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.seo-faq-item[open] {
+  border-color: var(--primary-brand);
+  box-shadow: 0 4px 16px rgba(46, 125, 50, 0.08);
+}
+
+.seo-faq-item summary {
+  list-style: none;
+  padding: 1.15rem 1.4rem;
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--neutral-dark);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  background: #FFFFFF;
+}
+
+.seo-faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.seo-faq-item summary::after {
+  content: '▾';
+  font-size: 1.15rem;
+  color: var(--primary-brand);
+  transition: transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.seo-faq-item[open] summary {
+  background: var(--clean-bg-soft);
+  color: var(--primary-brand);
+  border-bottom: 1px solid var(--neutral-border);
+}
+
+.seo-faq-item[open] summary::after {
+  transform: rotate(180deg);
+}
+
+.seo-faq-answer {
+  padding: 1.1rem 1.4rem;
+  font-size: 0.97rem;
+  line-height: 1.65;
+  color: var(--neutral-medium);
+  font-weight: 600;
+  margin: 0;
+}
+
+.service-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.service-feature-box {
+  background: #FFFFFF;
+  border: 1.5px solid var(--neutral-border);
+  border-left: 5px solid var(--primary-brand);
+  border-radius: var(--radius-md);
+  padding: 1.35rem 1.5rem;
+}
+
+.service-feature-box h3 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--neutral-dark);
+  margin-bottom: 0.4rem;
+}
+
+.service-feature-box p {
+  font-size: 0.95rem;
+  color: var(--neutral-medium);
+  font-weight: 600;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.related-links-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 768px) {
+  .service-feature-grid {
     grid-template-columns: 1fr;
   }
 }

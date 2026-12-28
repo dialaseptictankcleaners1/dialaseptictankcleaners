@@ -16,6 +16,9 @@ RewriteRule ^home/?$ home/index.html [L]
 
 # Clean URLs for directories with index.html
 RewriteRule ^services/?$ services/index.html [L]
+RewriteRule ^services/septic-tank-cleaning/?$ services/septic-tank-cleaning/index.html [L]
+RewriteRule ^services/stp-tank-cleaning/?$ services/stp-tank-cleaning/index.html [L]
+RewriteRule ^services/drainage-cleaning/?$ services/drainage-cleaning/index.html [L]
 RewriteRule ^blog/?$ blog/index.html [L]
 RewriteRule ^blog/hyderabad-sanitation-guide/?$ blog/hyderabad-sanitation-guide/index.html [L]
 RewriteRule ^blog/sewage-drain-cleaning-vehicles-hyderabad/?$ blog/sewage-drain-cleaning-vehicles-hyderabad/index.html [L]

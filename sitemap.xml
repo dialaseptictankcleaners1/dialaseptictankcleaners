@@ -3,15 +3,33 @@
   <!-- Homepage -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/home</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- Services Page -->
+  <!-- Services Hub & Dedicated Service Pages -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/services</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.dialaseptictankcleaners.com/services/septic-tank-cleaning</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.dialaseptictankcleaners.com/services/stp-tank-cleaning</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://www.dialaseptictankcleaners.com/services/drainage-cleaning</loc>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -19,60 +37,58 @@
   <!-- Sanitation Blog & Hyderabad Guides -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/hyderabad-sanitation-guide</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/sewage-drain-cleaning-vehicles-hyderabad</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/compliance-guide</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/how-often-to-clean-septic-tank</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/7-warning-signs-septic-tank-is-full</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/septic-tank-near-water-sump</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/post-monsoon-septic-check</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/mechanised-vs-manual-septic-cleaning</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-
   <url>
     <loc>https://www.dialaseptictankcleaners.com/blog/septic-tank-safety-never-go-inside</loc>
     <lastmod>2026-12-28</lastmod>
@@ -83,39 +99,33 @@
   <!-- Contact & Emergency Dispatch Hub -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/contact</loc>
-    <lastmod>2026-10-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
-  <!-- Terms & Conditions -->
+  <!-- Legal & Policy Pages -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/terms</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-
-  <!-- Privacy Policy -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/privacy-policy</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-
-  <!-- Legal Disclaimer -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/disclaimer</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
-
-  <!-- Cookies Policy -->
   <url>
     <loc>https://www.dialaseptictankcleaners.com/cookies</loc>
-    <lastmod>2026-09-10</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>

@@ -818,10 +818,10 @@ function initCookieConsent() {
     banner.innerHTML = `
       <div class="cookie-consent-header">
         <span class="cookie-consent-icon">🍪</span>
-        <h4 class="cookie-consent-title">We Value Your Privacy</h4>
+        <div class="cookie-consent-title">We Value Your Privacy</div>
       </div>
       <p class="cookie-consent-desc">
-        We use essential cookies to ensure rapid WhatsApp &amp; phone booking, and to analyze website performance. Read our <a href="cookies.html">Cookies Policy</a>.
+        We use essential cookies to ensure rapid WhatsApp &amp; phone booking, and to analyze website performance. Read our <a href="/cookies">Cookies Policy</a>.
       </p>
       <div class="cookie-consent-actions">
         <button type="button" class="btn btn-primary btn-sm" id="btnAcceptCookies">

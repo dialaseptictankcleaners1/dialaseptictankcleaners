@@ -1,5 +1,9 @@
 User-agent: *
 Allow: /
 Disallow: /404-Error
+Disallow: /Document_Access_Details/
+Disallow: /Business_Category_Analysis.html
+Disallow: /Business_Plan_Of_Action.html
+Disallow: /Website_Design_Layout_And_Structure.html
 
 Sitemap: https://www.dialaseptictankcleaners.com/sitemap.xml
