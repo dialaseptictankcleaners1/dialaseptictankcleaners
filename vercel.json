@@ -1,86 +1,320 @@
 {
   "cleanUrls": true,
   "redirects": [
-    { "source": "/", "destination": "/home", "permanent": true },
-    { "source": "/index.html", "destination": "/home", "permanent": true },
-    { "source": "/home/index.html", "destination": "/home", "permanent": true },
-    { "source": "/services.html", "destination": "/services", "permanent": true },
-    { "source": "/services/index.html", "destination": "/services", "permanent": true },
-    { "source": "/services/septic-tank-cleaning/index.html", "destination": "/services/septic-tank-cleaning", "permanent": true },
-    { "source": "/services/stp-tank-cleaning/index.html", "destination": "/services/stp-tank-cleaning", "permanent": true },
-    { "source": "/services/drainage-cleaning/index.html", "destination": "/services/drainage-cleaning", "permanent": true },
-    { "source": "/areas-we-serve.html", "destination": "/areas-we-serve", "permanent": true },
-    { "source": "/areas-we-serve/index.html", "destination": "/areas-we-serve", "permanent": true },
-    { "source": "/contact.html", "destination": "/contact", "permanent": true },
-    { "source": "/contact/index.html", "destination": "/contact", "permanent": true },
-    { "source": "/terms.html", "destination": "/terms", "permanent": true },
-    { "source": "/terms/index.html", "destination": "/terms", "permanent": true },
-    { "source": "/privacy-policy.html", "destination": "/privacy-policy", "permanent": true },
-    { "source": "/privacy-policy/index.html", "destination": "/privacy-policy", "permanent": true },
-    { "source": "/disclaimer.html", "destination": "/disclaimer", "permanent": true },
-    { "source": "/disclaimer/index.html", "destination": "/disclaimer", "permanent": true },
-    { "source": "/cookies.html", "destination": "/cookies", "permanent": true },
-    { "source": "/cookies/index.html", "destination": "/cookies", "permanent": true },
-    { "source": "/blog.html", "destination": "/blog", "permanent": true },
-    { "source": "/blog/index.html", "destination": "/blog", "permanent": true },
-    { "source": "/blog/hyderabad-sanitation-guide/index.html", "destination": "/blog/hyderabad-sanitation-guide", "permanent": true },
-    { "source": "/blog/sewage-drain-cleaning-vehicles-hyderabad/index.html", "destination": "/blog/sewage-drain-cleaning-vehicles-hyderabad", "permanent": true },
-    { "source": "/blog/compliance-guide/index.html", "destination": "/blog/compliance-guide", "permanent": true },
-    { "source": "/blog/how-often-to-clean-septic-tank/index.html", "destination": "/blog/how-often-to-clean-septic-tank", "permanent": true },
-    { "source": "/blog/7-warning-signs-septic-tank-is-full/index.html", "destination": "/blog/7-warning-signs-septic-tank-is-full", "permanent": true },
-    { "source": "/blog/septic-tank-near-water-sump/index.html", "destination": "/blog/septic-tank-near-water-sump", "permanent": true },
-    { "source": "/blog/post-monsoon-septic-check/index.html", "destination": "/blog/post-monsoon-septic-check", "permanent": true },
-    { "source": "/blog/mechanised-vs-manual-septic-cleaning/index.html", "destination": "/blog/mechanised-vs-manual-septic-cleaning", "permanent": true },
-    { "source": "/blog/septic-tank-safety-never-go-inside/index.html", "destination": "/blog/septic-tank-safety-never-go-inside", "permanent": true },
-    { "source": "/compliance", "destination": "/blog/compliance-guide", "permanent": true },
-    { "source": "/compliance.html", "destination": "/blog/compliance-guide", "permanent": true },
-    { "source": "/404.html", "destination": "/404-Error", "permanent": true },
-    { "source": "/404", "destination": "/404-Error", "permanent": true },
-    { "source": "/404-Error/index.html", "destination": "/404-Error", "permanent": true }
+    {
+      "source": "/",
+      "destination": "/home",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/home",
+      "permanent": true
+    },
+    {
+      "source": "/home/index.html",
+      "destination": "/home",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/index.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/septic-tank-cleaning/index.html",
+      "destination": "/services/septic-tank-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/services/stp-tank-cleaning/index.html",
+      "destination": "/services/stp-tank-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/services/drainage-cleaning/index.html",
+      "destination": "/services/drainage-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve.html",
+      "destination": "/areas-we-serve",
+      "permanent": true
+    },
+    {
+      "source": "/areas-we-serve/index.html",
+      "destination": "/areas-we-serve",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/contact/index.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/terms/index.html",
+      "destination": "/terms",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy/index.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/disclaimer.html",
+      "destination": "/disclaimer",
+      "permanent": true
+    },
+    {
+      "source": "/disclaimer/index.html",
+      "destination": "/disclaimer",
+      "permanent": true
+    },
+    {
+      "source": "/cookies.html",
+      "destination": "/cookies",
+      "permanent": true
+    },
+    {
+      "source": "/cookies/index.html",
+      "destination": "/cookies",
+      "permanent": true
+    },
+    {
+      "source": "/blog.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/index.html",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/blog/hyderabad-sanitation-guide/index.html",
+      "destination": "/blog/hyderabad-sanitation-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/sewage-drain-cleaning-vehicles-hyderabad/index.html",
+      "destination": "/blog/sewage-drain-cleaning-vehicles-hyderabad",
+      "permanent": true
+    },
+    {
+      "source": "/blog/compliance-guide/index.html",
+      "destination": "/blog/compliance-guide",
+      "permanent": true
+    },
+    {
+      "source": "/blog/how-often-to-clean-septic-tank/index.html",
+      "destination": "/blog/how-often-to-clean-septic-tank",
+      "permanent": true
+    },
+    {
+      "source": "/blog/7-warning-signs-septic-tank-is-full/index.html",
+      "destination": "/blog/7-warning-signs-septic-tank-is-full",
+      "permanent": true
+    },
+    {
+      "source": "/blog/septic-tank-near-water-sump/index.html",
+      "destination": "/blog/septic-tank-near-water-sump",
+      "permanent": true
+    },
+    {
+      "source": "/blog/post-monsoon-septic-check/index.html",
+      "destination": "/blog/post-monsoon-septic-check",
+      "permanent": true
+    },
+    {
+      "source": "/blog/mechanised-vs-manual-septic-cleaning/index.html",
+      "destination": "/blog/mechanised-vs-manual-septic-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/blog/septic-tank-safety-never-go-inside/index.html",
+      "destination": "/blog/septic-tank-safety-never-go-inside",
+      "permanent": true
+    },
+    {
+      "source": "/blog/water-tank-and-sump-cleaning/index.html",
+      "destination": "/blog/water-tank-and-sump-cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/compliance",
+      "destination": "/blog/compliance-guide",
+      "permanent": true
+    },
+    {
+      "source": "/compliance.html",
+      "destination": "/blog/compliance-guide",
+      "permanent": true
+    },
+    {
+      "source": "/404.html",
+      "destination": "/404-Error",
+      "permanent": true
+    },
+    {
+      "source": "/404",
+      "destination": "/404-Error",
+      "permanent": true
+    },
+    {
+      "source": "/404-Error/index.html",
+      "destination": "/404-Error",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/home", "destination": "/home/index.html" },
-    { "source": "/services", "destination": "/services/index.html" },
-    { "source": "/services/septic-tank-cleaning", "destination": "/services/septic-tank-cleaning/index.html" },
-    { "source": "/services/stp-tank-cleaning", "destination": "/services/stp-tank-cleaning/index.html" },
-    { "source": "/services/drainage-cleaning", "destination": "/services/drainage-cleaning/index.html" },
-    { "source": "/areas-we-serve", "destination": "/areas-we-serve/index.html" },
-    { "source": "/blog", "destination": "/blog/index.html" },
-    { "source": "/blog/hyderabad-sanitation-guide", "destination": "/blog/hyderabad-sanitation-guide/index.html" },
-    { "source": "/blog/sewage-drain-cleaning-vehicles-hyderabad", "destination": "/blog/sewage-drain-cleaning-vehicles-hyderabad/index.html" },
-    { "source": "/blog/compliance-guide", "destination": "/blog/compliance-guide/index.html" },
-    { "source": "/blog/how-often-to-clean-septic-tank", "destination": "/blog/how-often-to-clean-septic-tank/index.html" },
-    { "source": "/blog/7-warning-signs-septic-tank-is-full", "destination": "/blog/7-warning-signs-septic-tank-is-full/index.html" },
-    { "source": "/blog/septic-tank-near-water-sump", "destination": "/blog/septic-tank-near-water-sump/index.html" },
-    { "source": "/blog/post-monsoon-septic-check", "destination": "/blog/post-monsoon-septic-check/index.html" },
-    { "source": "/blog/mechanised-vs-manual-septic-cleaning", "destination": "/blog/mechanised-vs-manual-septic-cleaning/index.html" },
-    { "source": "/blog/septic-tank-safety-never-go-inside", "destination": "/blog/septic-tank-safety-never-go-inside/index.html" },
-    { "source": "/contact", "destination": "/contact/index.html" },
-    { "source": "/terms", "destination": "/terms/index.html" },
-    { "source": "/privacy-policy", "destination": "/privacy-policy/index.html" },
-    { "source": "/disclaimer", "destination": "/disclaimer/index.html" },
-    { "source": "/cookies", "destination": "/cookies/index.html" },
-    { "source": "/404-Error", "destination": "/404-Error/index.html" }
+    {
+      "source": "/home",
+      "destination": "/home/index.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services/index.html"
+    },
+    {
+      "source": "/services/septic-tank-cleaning",
+      "destination": "/services/septic-tank-cleaning/index.html"
+    },
+    {
+      "source": "/services/stp-tank-cleaning",
+      "destination": "/services/stp-tank-cleaning/index.html"
+    },
+    {
+      "source": "/services/drainage-cleaning",
+      "destination": "/services/drainage-cleaning/index.html"
+    },
+    {
+      "source": "/areas-we-serve",
+      "destination": "/areas-we-serve/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/hyderabad-sanitation-guide",
+      "destination": "/blog/hyderabad-sanitation-guide/index.html"
+    },
+    {
+      "source": "/blog/sewage-drain-cleaning-vehicles-hyderabad",
+      "destination": "/blog/sewage-drain-cleaning-vehicles-hyderabad/index.html"
+    },
+    {
+      "source": "/blog/compliance-guide",
+      "destination": "/blog/compliance-guide/index.html"
+    },
+    {
+      "source": "/blog/how-often-to-clean-septic-tank",
+      "destination": "/blog/how-often-to-clean-septic-tank/index.html"
+    },
+    {
+      "source": "/blog/7-warning-signs-septic-tank-is-full",
+      "destination": "/blog/7-warning-signs-septic-tank-is-full/index.html"
+    },
+    {
+      "source": "/blog/septic-tank-near-water-sump",
+      "destination": "/blog/septic-tank-near-water-sump/index.html"
+    },
+    {
+      "source": "/blog/post-monsoon-septic-check",
+      "destination": "/blog/post-monsoon-septic-check/index.html"
+    },
+    {
+      "source": "/blog/mechanised-vs-manual-septic-cleaning",
+      "destination": "/blog/mechanised-vs-manual-septic-cleaning/index.html"
+    },
+    {
+      "source": "/blog/septic-tank-safety-never-go-inside",
+      "destination": "/blog/septic-tank-safety-never-go-inside/index.html"
+    },
+    {
+      "source": "/blog/water-tank-and-sump-cleaning",
+      "destination": "/blog/water-tank-and-sump-cleaning/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms/index.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy/index.html"
+    },
+    {
+      "source": "/disclaimer",
+      "destination": "/disclaimer/index.html"
+    },
+    {
+      "source": "/cookies",
+      "destination": "/cookies/index.html"
+    },
+    {
+      "source": "/404-Error",
+      "destination": "/404-Error/index.html"
+    }
   ],
   "headers": [
     {
       "source": "/assets/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(styles\\.css|styles\\.min\\.css|app\\.js|app\\.min\\.js)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
       ]
     }
   ]

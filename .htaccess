@@ -30,6 +30,7 @@ RewriteRule ^blog/septic-tank-near-water-sump/?$ blog/septic-tank-near-water-sum
 RewriteRule ^blog/post-monsoon-septic-check/?$ blog/post-monsoon-septic-check/index.html [L]
 RewriteRule ^blog/mechanised-vs-manual-septic-cleaning/?$ blog/mechanised-vs-manual-septic-cleaning/index.html [L]
 RewriteRule ^blog/septic-tank-safety-never-go-inside/?$ blog/septic-tank-safety-never-go-inside/index.html [L]
+RewriteRule ^blog/water-tank-and-sump-cleaning/?$ blog/water-tank-and-sump-cleaning/index.html [L]
 RewriteRule ^compliance/?$ blog/compliance-guide/index.html [L]
 RewriteRule ^contact/?$ contact/index.html [L]
 RewriteRule ^terms/?$ terms/index.html [L]
